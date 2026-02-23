@@ -1,4 +1,4 @@
-export interface Destenation {
+export interface Destination {
     id: number;
     title: string;
     description: string;

@@ -29,14 +29,14 @@ export default function DestinationCard({ id, image, title, description, travele
 
                 <div className="flex flex-col gap-2 max-w-[286px]">
                     <h3 className="text-4xl font-bold text-white">{title}</h3>
-                    <p className="text-md text-white ">{description}</p>
+                    <p className="text-base md:text-lg text-white">{description}</p>
                 </div>
 
                 <div className="flex items-center gap-4">
                     <Image src={traveler.image} alt={traveler.name} width={120} height={120} className="w-10 h-10 rounded-full" />
                     <div className="flex flex-col">
-                        <h6 className="text-sm text-white font-bold">{traveler.name}</h6>
-                        <p className="text-sm text-white">{traveler.status}</p>
+                        <h6 className="text-base text-white font-bold">{traveler.name}</h6>
+                        <p className="text-base text-white">{traveler.status}</p>
                     </div>
                 </div>
             </div>
